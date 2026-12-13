@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Имя поставщика идентификаторов является недействительным.</text>
+  <text key="ender.identity.provider_unknown">Запрошенный поставщик идентификаторов неизвестен.</text>
+  <text key="ender.identity.provider_unconfigured">Поставщик идентификаторов не настроен.</text>
+</translations>

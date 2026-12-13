@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "身份證提供者名稱不合法。",
+  "ender.identity.provider_unknown": "所要求身份證提供者未知。",
+  "ender.identity.provider_unconfigured": "身份證提供者未被設定。"
+}

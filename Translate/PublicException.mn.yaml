@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Тоног төхөөрөмж нийлүүлэгчийн нэр ямар ч эрхгүй юм."
+ender.identity.provider_unknown: "Загвартай идентификатор нийлүүлэгч нь мэдэгдсэн юм."
+ender.identity.provider_unconfigured: "Идентификатор нийлүүлэгч нь конфигурируулсан биш юм."

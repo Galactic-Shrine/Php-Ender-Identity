@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Ime pružatelja identifikacije je nevažeće.</text>
+  <text key="ender.identity.provider_unknown">Zahtjev za identifikaciju pružatelja je nepoznat.</text>
+  <text key="ender.identity.provider_unconfigured">Identifikacijski pružatelj nije konfiguriran.</text>
+</translations>

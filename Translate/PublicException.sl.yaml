@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Ime ponudnika identifikatorja je neveljavno."
+ender.identity.provider_unknown: "Zahtevani ponudnik identifikatorja ni znan."
+ender.identity.provider_unconfigured: "Ponudnik identifikatorja ni nastavljen."

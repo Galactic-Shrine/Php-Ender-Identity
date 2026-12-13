@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">שם ספק המזהה הוא לא חוקי.</text>
+  <text key="ender.identity.provider_unknown">ספק המזה המבוקש אינו ידוע.</text>
+  <text key="ender.identity.provider_unconfigured">ספק המזהה אינו מוגדר.</text>
+</translations>

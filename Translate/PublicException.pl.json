@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Nazwa dostawcy identyfikatorów jest niepoprawna.",
+  "ender.identity.provider_unknown": "Wymagany dostawca identyfikatorów jest nieznany.",
+  "ender.identity.provider_unconfigured": "Dostawca identyfikatorów nie jest skonfigurowany."
+}

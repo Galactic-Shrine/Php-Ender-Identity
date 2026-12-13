@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">شناخت کنندہ فراہم کُنندہ نا معلوم ہوتا ہے.</text>
+  <text key="ender.identity.provider_unknown">درخواست کنندہ فراہم کُنندہ نامعلوم ہے.</text>
+  <text key="ender.identity.provider_unconfigured">شناختی فراہم کُنندہ نیا نہیں ہے.</text>
+</translations>

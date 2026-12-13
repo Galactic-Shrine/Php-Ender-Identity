@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mr" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.identity.provider_name_invalid" xml:space="preserve"><source>The identifier provider name is invalid.</source><target>या प्रकरणाचे नाव अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.identity.provider_unknown" xml:space="preserve"><source>The requested identifier provider is unknown.</source><target>यासाठी मागितेचे प्रमाणपत्र निर्माता अज्ञात आहे.</target></trans-unit>
+      <trans-unit id="ender.identity.provider_unconfigured" xml:space="preserve"><source>The identifier provider is not configured.</source><target>यासाठी प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे प्रकरणाचे.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

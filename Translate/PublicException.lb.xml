@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Den Identifizéierer Provider ass invalid.</text>
+  <text key="ender.identity.provider_unknown">Den identifizéiert Provider ass unbekannt.</text>
+  <text key="ender.identity.provider_unconfigured">De Identifikatioun Provider ass net konfiguréiert.</text>
+</translations>

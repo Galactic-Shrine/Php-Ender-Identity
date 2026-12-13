@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">El nom del proveïdor d&#x27; identificador no és vàlid.</text>
+  <text key="ender.identity.provider_unknown">El proveïdor d&#x27; identificador sol· licitat és desconegut.</text>
+  <text key="ender.identity.provider_unconfigured">El proveïdor d&#x27; identificador no està configurat.</text>
+</translations>

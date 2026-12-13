@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Nama penyedia identitas iku tidak sah.",
+  "ender.identity.provider_unknown": "Penyedia identifikasi sing dituntut iku tak dikenal.",
+  "ender.identity.provider_unconfigured": "Penyedia pengidentifikasi tidak dikonfigurasi."
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Mae&#x27;r nom i&#x27;r cwsmeriaid yn defnydd.</text>
+  <text key="ender.identity.provider_unknown">Mae&#x27;r cwsmeriaid i&#x27;r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid.</text>
+  <text key="ender.identity.provider_unconfigured">Mae&#x27;r cwsmeriaid yn cael ei configur yn y cwsmeriaid.</text>
+</translations>

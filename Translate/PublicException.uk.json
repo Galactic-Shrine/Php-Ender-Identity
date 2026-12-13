@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Ім'я ідентифікатора недійсним.",
+  "ender.identity.provider_unknown": "Невідомий постачальник ідентифікаторів запиту.",
+  "ender.identity.provider_unconfigured": "Не налаштовано ідентифікатора."
+}

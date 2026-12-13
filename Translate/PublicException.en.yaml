@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "The identifier provider name is invalid."
+ender.identity.provider_unknown: "The requested identifier provider is unknown."
+ender.identity.provider_unconfigured: "The identifier provider is not configured."

@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Identifikationsleverantörens namn är ogiltigt."
+ender.identity.provider_unknown: "Den begärda leverantören av identifierare är okänd."
+ender.identity.provider_unconfigured: "Identifikationsleverantören är inte konfigurerad."

@@ -19,7 +19,7 @@ final class IdentityManager implements IdentifierFactoryInterface
     public function Register(string $Name, IdentifierFactoryInterface $Provider): void
     {
         if (!preg_match('/\A[a-z][a-z0-9_-]*\z/D', $Name)) {
-            throw new IdentityException('Invalid identifier provider name.');
+            throw IdentityException::ForPublicMessage('ender.identity.provider_name_invalid', 'The identifier provider name is invalid.', 'Invalid identifier provider name.');
         }
         $this->Providers[$Name] = $Provider;
     }
@@ -27,7 +27,7 @@ final class IdentityManager implements IdentifierFactoryInterface
     public function Select(string $Name): void
     {
         if (!isset($this->Providers[$Name])) {
-            throw new IdentityException('Unknown identity provider: ' . $Name);
+            throw IdentityException::ForPublicMessage('ender.identity.provider_unknown', 'The requested identifier provider is unknown.', 'Unknown identity provider: ' . $Name);
         }
         $this->DefaultProvider = $Name;
     }
@@ -50,6 +50,6 @@ final class IdentityManager implements IdentifierFactoryInterface
     private function GetFactory(): IdentifierFactoryInterface
     {
         return $this->Providers[$this->DefaultProvider]
-            ?? throw new IdentityException('Identity provider is not configured: ' . $this->DefaultProvider);
+            ?? throw IdentityException::ForPublicMessage('ender.identity.provider_unconfigured', 'The identifier provider is not configured.', 'Identity provider is not configured: ' . $this->DefaultProvider);
     }
 }

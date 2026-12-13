@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Идентификатордун провайдеринин аталышы жараксыз.",
+  "ender.identity.provider_unknown": "Сураныч менен берилген идентификатордун провайдери белгисиз.",
+  "ender.identity.provider_unconfigured": "Идентификатордун провайдери конфигурацияланган эмес."
+}

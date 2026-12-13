@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Název poskytovatele identifikátoru je neplatný.",
+  "ender.identity.provider_unknown": "Požadovaný poskytovatel identifikátoru není znám.",
+  "ender.identity.provider_unconfigured": "Poskytovatel identifikátoru není nakonfigurován."
+}

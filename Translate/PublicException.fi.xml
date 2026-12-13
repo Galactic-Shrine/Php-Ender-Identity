@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Tunnisteen tarjoajan nimi on virheellinen.</text>
+  <text key="ender.identity.provider_unknown">Pyydetyn tunnisteen tarjoajaa ei tunneta.</text>
+  <text key="ender.identity.provider_unconfigured">Tunnisteen tarjoajaa ei ole konfiguroitu.</text>
+</translations>

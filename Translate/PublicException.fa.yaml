@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "نام ارائه دهنده شناسه بی اعتبار است."
+ender.identity.provider_unknown: "ارائه دهنده شناسه درخواست شده ناشناخته است."
+ender.identity.provider_unconfigured: "ارائه دهنده شناسه پیکربندی نشده است."

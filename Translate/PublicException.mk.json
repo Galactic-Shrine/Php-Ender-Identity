@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Името на идентификаторот е невалидно.",
+  "ender.identity.provider_unknown": "Идентификуваниот провајдер е непознат.",
+  "ender.identity.provider_unconfigured": "Идентификаторот не е конфигуриран."
+}

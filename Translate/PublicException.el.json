@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Το όνομα του παρόχου αναγνώρισης είναι άκυρο.",
+  "ender.identity.provider_unknown": "Ο αιτών πάροχος αναγνωριστικών κωδικών είναι άγνωστος.",
+  "ender.identity.provider_unconfigured": "Ο πάροχος του αναγνωριστικού δεν έχει ρυθμιστεί."
+}

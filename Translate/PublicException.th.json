@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "ชื่อผู้ระบุไม่ถูกต้อง",
+  "ender.identity.provider_unknown": "ไม่ทราบตัวระบุที่ร้องขอมา",
+  "ender.identity.provider_unconfigured": "ผู้จัดทํายังไม่ได้รับการปรับแต่ง"
+}

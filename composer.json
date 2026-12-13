@@ -11,6 +11,7 @@
   ],
   "require": {
     "php": "^8.4",
+    "galactic-shrine/translation-contracts": "^0.1",
     "ender/identity-contracts": "^0.1"
   },
   "autoload": {

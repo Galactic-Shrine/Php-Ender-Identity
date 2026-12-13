@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "識別子プロバイダ名が無効です。",
+  "ender.identity.provider_unknown": "要求された識別子プロバイダは不明です。",
+  "ender.identity.provider_unconfigured": "識別子プロバイダは設定されていません。"
+}

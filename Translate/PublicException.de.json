@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Der Name des Bezeichners ist ungültig.",
+  "ender.identity.provider_unknown": "Der angeforderte identifikatoranbieter ist unbekannt.",
+  "ender.identity.provider_unconfigured": "Der Identifier Provider ist nicht konfiguriert."
+}

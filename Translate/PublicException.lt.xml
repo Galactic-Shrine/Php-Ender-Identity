@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Unikalus identifikatoriaus teikėjo pavadinimas yra neteisingas.</text>
+  <text key="ender.identity.provider_unknown">Prašomas identifikatoriaus teikėjas nežinomas.</text>
+  <text key="ender.identity.provider_unconfigured">Identifikatoriaus teikėjas nėra konfigūruotas.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "O nome do fornecedor identificador é inválido."
+ender.identity.provider_unknown: "O fornecedor identificador solicitado é desconhecido."
+ender.identity.provider_unconfigured: "O provedor identificador não está configurado."

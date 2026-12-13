@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">نام ارائه دهنده شناسه بی اعتبار است.</text>
+  <text key="ender.identity.provider_unknown">ارائه دهنده شناسه درخواست شده ناشناخته است.</text>
+  <text key="ender.identity.provider_unconfigured">ارائه دهنده شناسه پیکربندی نشده است.</text>
+</translations>

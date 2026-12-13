@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Walang bisa ang pangalan ng cidentifier provider.",
+  "ender.identity.provider_unknown": "Hindi alam ang hiniling na videntifier provider.",
+  "ender.identity.provider_unconfigured": "Ang cidentifier provider ay hindi nakaayos."
+}

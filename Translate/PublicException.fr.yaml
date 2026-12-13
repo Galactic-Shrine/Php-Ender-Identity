@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Le nom du fournisseur d’identifiants est invalide."
+ender.identity.provider_unknown: "Le fournisseur d’identifiants demandé est inconnu."
+ender.identity.provider_unconfigured: "Le fournisseur d’identifiants est absent de la configuration."

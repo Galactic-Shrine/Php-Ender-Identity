@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "O nome do provedor de identificación é inválido.",
+  "ender.identity.provider_unknown": "O provedor de identificación solicitado é descoñecido.",
+  "ender.identity.provider_unconfigured": "O identificador non está configurado."
+}

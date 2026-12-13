@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Nafn viðbótaraðila er óþekkt.",
+  "ender.identity.provider_unknown": "Sérhverfi sem er tilkynnt er óþekkt.",
+  "ender.identity.provider_unconfigured": "Uppgötvunarfyrirtæki er ekki búin að setja upp."
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Il nome del provider identificativo non è valido.</text>
+  <text key="ender.identity.provider_unknown">Il fornitore di identificatori richiesto è sconosciuto.</text>
+  <text key="ender.identity.provider_unconfigured">Il provider identificativo non è configurato.</text>
+</translations>

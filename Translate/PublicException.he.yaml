@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "שם ספק המזהה הוא לא חוקי."
+ender.identity.provider_unknown: "ספק המזה המבוקש אינו ידוע."
+ender.identity.provider_unconfigured: "ספק המזהה אינו מוגדר."

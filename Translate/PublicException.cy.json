@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Mae'r nom i'r cwsmeriaid yn defnydd.",
+  "ender.identity.provider_unknown": "Mae'r cwsmeriaid i'r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid.",
+  "ender.identity.provider_unconfigured": "Mae'r cwsmeriaid yn cael ei configur yn y cwsmeriaid."
+}

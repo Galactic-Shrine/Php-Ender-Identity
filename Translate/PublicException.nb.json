@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Navnet på identifikatorleverandøren er ugyldig.",
+  "ender.identity.provider_unknown": "Den etterspurte identifikatorleverandøren er ukjent.",
+  "ender.identity.provider_unconfigured": "Identifikatoren er ikke konfigurert."
+}

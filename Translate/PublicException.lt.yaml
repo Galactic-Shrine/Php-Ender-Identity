@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Unikalus identifikatoriaus teikėjo pavadinimas yra neteisingas."
+ender.identity.provider_unknown: "Prašomas identifikatoriaus teikėjas nežinomas."
+ender.identity.provider_unconfigured: "Identifikatoriaus teikėjas nėra konfigūruotas."

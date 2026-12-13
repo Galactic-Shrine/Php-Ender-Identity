@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">د مشخصات عرضه کوونکي د نام نلري دی.</text>
+  <text key="ender.identity.provider_unknown">د درخواست د مشخصات عرضه کوونکي معلوم نه دی.</text>
+  <text key="ender.identity.provider_unconfigured">د شناسې عرضه کوونکي تنظیم نه دی.</text>
+</translations>

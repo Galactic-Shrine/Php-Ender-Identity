@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">दाङका नाम अयोग्य छ ।</text>
+  <text key="ender.identity.provider_unknown">अनुरोधित पहचानकर्ता अज्ञात छ ।</text>
+  <text key="ender.identity.provider_unconfigured">इन्जिनियरिङ प्रबन्धक स्थापित हुन नसक्ने छ ।</text>
+</translations>

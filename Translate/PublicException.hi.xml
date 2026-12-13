@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">पहचानकर्ता प्रदाता का नाम अमान्य है।</text>
+  <text key="ender.identity.provider_unknown">अनुरोधित पहचानकर्ता प्रदाता अज्ञात है।</text>
+  <text key="ender.identity.provider_unconfigured">पहचानकर्ता प्रदाता को कॉन्फ़िगर नहीं किया गया है।</text>
+</translations>

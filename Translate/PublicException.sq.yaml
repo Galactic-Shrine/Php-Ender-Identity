@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Emri i furnizuesve të identifikuar është i pavlefshëm."
+ender.identity.provider_unknown: "Ofruesi i kërkuar për identifikimin nuk është i njohur."
+ender.identity.provider_unconfigured: "Ofruesi i identifikimit nuk është konfiguruar."

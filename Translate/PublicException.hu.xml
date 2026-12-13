@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">A szolgáltató neve érvénytelen.</text>
+  <text key="ender.identity.provider_unknown">A kért azonosító nem ismert.</text>
+  <text key="ender.identity.provider_unconfigured">Az azonosító szolgáltatója nincs beállítva.</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "El nom del proveïdor d' identificador no és vàlid.",
+  "ender.identity.provider_unknown": "El proveïdor d' identificador sol· licitat és desconegut.",
+  "ender.identity.provider_unconfigured": "El proveïdor d' identificador no està configurat."
+}

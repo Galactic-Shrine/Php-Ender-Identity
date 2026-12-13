@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">اسم مزود الهوية باطل.</text>
+  <text key="ender.identity.provider_unknown">ومزود تحديد الهوية المطلوب غير معروف.</text>
+  <text key="ender.identity.provider_unconfigured">لم يتم تشكيل مُقدِّم تحديد الهوية.</text>
+</translations>

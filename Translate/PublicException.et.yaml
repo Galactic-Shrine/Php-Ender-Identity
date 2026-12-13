@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Identifikaatori pakkuja nimi on vigane."
+ender.identity.provider_unknown: "Taotletud identifikaatori pakkuja ei ole teada."
+ender.identity.provider_unconfigured: "Identifikaatori pakkuja ei ole seadistatud."

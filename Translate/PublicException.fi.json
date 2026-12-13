@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Tunnisteen tarjoajan nimi on virheellinen.",
+  "ender.identity.provider_unknown": "Pyydetyn tunnisteen tarjoajaa ei tunneta.",
+  "ender.identity.provider_unconfigured": "Tunnisteen tarjoajaa ei ole konfiguroitu."
+}

@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Denumirea furnizorului de identificator nu este valabilă."
+ender.identity.provider_unknown: "Furnizorul de identificatori solicitat nu este cunoscut."
+ender.identity.provider_unconfigured: "Furnizorul de identificator nu este configurat."

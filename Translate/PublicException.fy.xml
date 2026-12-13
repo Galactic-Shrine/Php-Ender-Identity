@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">De identifikaasje provider namme is feroarlik.</text>
+  <text key="ender.identity.provider_unknown">De oanbiede identifikaasje provider is ûnbekend.</text>
+  <text key="ender.identity.provider_unconfigured">De identifikaasje provider is noch konfigurearre.</text>
+</translations>

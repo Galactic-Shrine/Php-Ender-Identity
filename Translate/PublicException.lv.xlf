@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="lv" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.identity.provider_name_invalid" xml:space="preserve"><source>The identifier provider name is invalid.</source><target>Identifikatora nodrošinātāja nosaukums nav derīgs.</target></trans-unit>
+      <trans-unit id="ender.identity.provider_unknown" xml:space="preserve"><source>The requested identifier provider is unknown.</source><target>Pieprasītā identifikatora nodrošinātājs nav zināms.</target></trans-unit>
+      <trans-unit id="ender.identity.provider_unconfigured" xml:space="preserve"><source>The identifier provider is not configured.</source><target>Identifikatoru sniedzējs nav konfigurēts.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

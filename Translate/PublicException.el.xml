@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Το όνομα του παρόχου αναγνώρισης είναι άκυρο.</text>
+  <text key="ender.identity.provider_unknown">Ο αιτών πάροχος αναγνωριστικών κωδικών είναι άγνωστος.</text>
+  <text key="ender.identity.provider_unconfigured">Ο πάροχος του αναγνωριστικού δεν έχει ρυθμιστεί.</text>
+</translations>

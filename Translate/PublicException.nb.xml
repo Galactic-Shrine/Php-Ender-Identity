@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Navnet på identifikatorleverandøren er ugyldig.</text>
+  <text key="ender.identity.provider_unknown">Den etterspurte identifikatorleverandøren er ukjent.</text>
+  <text key="ender.identity.provider_unconfigured">Identifikatoren er ikke konfigurert.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "اسم مزود الهوية باطل."
+ender.identity.provider_unknown: "ومزود تحديد الهوية المطلوب غير معروف."
+ender.identity.provider_unconfigured: "لم يتم تشكيل مُقدِّم تحديد الهوية."

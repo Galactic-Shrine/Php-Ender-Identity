@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Tha e ann ann an identifier provider.</text>
+  <text key="ender.identity.provider_unknown">Tha e na h-ear na h-ear na h-ear na h-ear.</text>
+  <text key="ender.identity.provider_unconfigured">Tha an identifier provider a tha thu configure.</text>
+</translations>

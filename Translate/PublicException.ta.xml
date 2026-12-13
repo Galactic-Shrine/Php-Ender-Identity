@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">அடையாள அட்டை வழங்குநர் பெயர் தவறானது.</text>
+  <text key="ender.identity.provider_unknown">தேர்ந்தெடுக்கப்பட்ட அடையாளம் வழங்குநர் தெரியாது.</text>
+  <text key="ender.identity.provider_unconfigured">அடையாளம் வழங்குநர் அமைக்கப்படவில்லை.</text>
+</translations>

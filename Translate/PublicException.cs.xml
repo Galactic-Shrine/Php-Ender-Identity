@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Název poskytovatele identifikátoru je neplatný.</text>
+  <text key="ender.identity.provider_unknown">Požadovaný poskytovatel identifikátoru není znám.</text>
+  <text key="ender.identity.provider_unconfigured">Poskytovatel identifikátoru není nakonfigurován.</text>
+</translations>

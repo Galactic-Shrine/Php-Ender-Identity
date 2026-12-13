@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Імёны прадастаўшчыка ідэнтыфікацыі невядома.</text>
+  <text key="ender.identity.provider_unknown">Кнігадрукаванне адкрыла шырокі шлях для</text>
+  <text key="ender.identity.provider_unconfigured">Ідэнтыфікацыйны працэс не наладжваецца.</text>
+</translations>

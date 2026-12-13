@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Тоног төхөөрөмж нийлүүлэгчийн нэр ямар ч эрхгүй юм.</text>
+  <text key="ender.identity.provider_unknown">Загвартай идентификатор нийлүүлэгч нь мэдэгдсэн юм.</text>
+  <text key="ender.identity.provider_unconfigured">Идентификатор нийлүүлэгч нь конфигурируулсан биш юм.</text>
+</translations>

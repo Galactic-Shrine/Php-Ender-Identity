@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Identifikatzailearen izena ez da baliozkoa."
+ender.identity.provider_unknown: "Eskatutako identifikatzaile-hornitzailea ezezaguna da."
+ender.identity.provider_unconfigured: "Identifikatzailearen hornitzailea ez dago konfiguratuta."

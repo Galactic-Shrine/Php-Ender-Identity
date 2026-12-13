@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">İnaniziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziz.</text>
+  <text key="ender.identity.provider_unknown">İtlamadan identifikatori providerimiz isilmaydi.</text>
+  <text key="ender.identity.provider_unconfigured">Identifier provider ko‘figuradi.</text>
+</translations>

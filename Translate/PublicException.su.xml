@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Nombor provider anu sah.</text>
+  <text key="ender.identity.provider_unknown">Providér identifier anu diminta nyaéta tak dikenal.</text>
+  <text key="ender.identity.provider_unconfigured">Providér identifier teu dikonfigurasi.</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "সনাক্তকারীর নাম বৈধ নয়।",
+  "ender.identity.provider_unknown": "অনুরোধ করা সনাক্তকারী সঠিক নয়।",
+  "ender.identity.provider_unconfigured": "আইডেন্টিফায়ার সঠিকরূপে কনফিগার করা হয়নি।"
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Ti maysa a pagarigan ket ti maysa a pagarigan ket ti maysa a pagarigan ket ti maysa a pagarigan ket ti maysa a pagarigan ket ti maysa a pagarigan.</text>
+  <text key="ender.identity.provider_unknown">Ti maysa a pagarigan ket ni Eliezer a nakaitalkan ti adu a sanikua ni Jehova.</text>
+  <text key="ender.identity.provider_unconfigured">Ti identifier provider ket ti konfiguro.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Имя поставщика идентификаторов является недействительным."
+ender.identity.provider_unknown: "Запрошенный поставщик идентификаторов неизвестен."
+ender.identity.provider_unconfigured: "Поставщик идентификаторов не настроен."

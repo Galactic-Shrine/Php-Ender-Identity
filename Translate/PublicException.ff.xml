@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Somi, Somi, Somi, Somi, Somi, Somi, Somi, Somi, Somi</text>
+  <text key="ender.identity.provider_unknown">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.identity.provider_unconfigured">ID-Server ko ko konfiguro.</text>
+</translations>

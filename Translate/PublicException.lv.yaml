@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "Identifikatora nodrošinātāja nosaukums nav derīgs."
+ender.identity.provider_unknown: "Pieprasītā identifikatora nodrošinātājs nav zināms."
+ender.identity.provider_unconfigured: "Identifikatoru sniedzējs nav konfigurēts."

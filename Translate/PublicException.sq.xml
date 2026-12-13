@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Emri i furnizuesve të identifikuar është i pavlefshëm.</text>
+  <text key="ender.identity.provider_unknown">Ofruesi i kërkuar për identifikimin nuk është i njohur.</text>
+  <text key="ender.identity.provider_unconfigured">Ofruesi i identifikimit nuk është konfiguruar.</text>
+</translations>

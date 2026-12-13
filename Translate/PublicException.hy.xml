@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Հրատարակիչի անունը անպայման է.</text>
+  <text key="ender.identity.provider_unknown">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.</text>
+  <text key="ender.identity.provider_unconfigured">Հիմնական հոդված՝ Հաճախորդը չի պատրաստվում.</text>
+</translations>

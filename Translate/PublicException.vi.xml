@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Tên nhà cung cấp nhận diện không hợp lệ.</text>
+  <text key="ender.identity.provider_unknown">Không biết nhà cung cấp nhận diện đã yêu cầu.</text>
+  <text key="ender.identity.provider_unconfigured">Chưa cấu hình trình cung cấp nhận diện.</text>
+</translations>

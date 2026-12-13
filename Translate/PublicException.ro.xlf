@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ro" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.identity.provider_name_invalid" xml:space="preserve"><source>The identifier provider name is invalid.</source><target>Denumirea furnizorului de identificator nu este valabilă.</target></trans-unit>
+      <trans-unit id="ender.identity.provider_unknown" xml:space="preserve"><source>The requested identifier provider is unknown.</source><target>Furnizorul de identificatori solicitat nu este cunoscut.</target></trans-unit>
+      <trans-unit id="ender.identity.provider_unconfigured" xml:space="preserve"><source>The identifier provider is not configured.</source><target>Furnizorul de identificator nu este configurat.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

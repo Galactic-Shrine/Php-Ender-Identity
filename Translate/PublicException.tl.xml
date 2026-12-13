@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Walang bisa ang pangalan ng cidentifier provider.</text>
+  <text key="ender.identity.provider_unknown">Hindi alam ang hiniling na videntifier provider.</text>
+  <text key="ender.identity.provider_unconfigured">Ang cidentifier provider ay hindi nakaayos.</text>
+</translations>

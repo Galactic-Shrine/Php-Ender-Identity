@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "De naam van de provider is ongeldig."
+ender.identity.provider_unknown: "De gevraagde identifier is niet bekend."
+ender.identity.provider_unconfigured: "De identifier is niet geconfigureerd."

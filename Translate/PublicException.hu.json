@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "A szolgáltató neve érvénytelen.",
+  "ender.identity.provider_unknown": "A kért azonosító nem ismert.",
+  "ender.identity.provider_unconfigured": "Az azonosító szolgáltatója nincs beállítva."
+}

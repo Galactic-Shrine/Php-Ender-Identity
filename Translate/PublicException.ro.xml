@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Denumirea furnizorului de identificator nu este valabilă.</text>
+  <text key="ender.identity.provider_unknown">Furnizorul de identificatori solicitat nu este cunoscut.</text>
+  <text key="ender.identity.provider_unconfigured">Furnizorul de identificator nu este configurat.</text>
+</translations>

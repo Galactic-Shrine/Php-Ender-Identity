@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Identifikatzailearen izena ez da baliozkoa.</text>
+  <text key="ender.identity.provider_unknown">Eskatutako identifikatzaile-hornitzailea ezezaguna da.</text>
+  <text key="ender.identity.provider_unconfigured">Identifikatzailearen hornitzailea ez dago konfiguratuta.</text>
+</translations>

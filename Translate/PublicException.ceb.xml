@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Ang ngalan sa mga provider mao ang invalid.</text>
+  <text key="ender.identity.provider_unknown">Ang impormasyon nga impormasyon nga impormasyon mao ang unknown.</text>
+  <text key="ender.identity.provider_unconfigured">Ang identifier provider maoy konfiguro.</text>
+</translations>

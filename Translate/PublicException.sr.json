@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Имена провајдера идентификације је неважећа.",
+  "ender.identity.provider_unknown": "Понуђач захтеваног идентификатора је непознат.",
+  "ender.identity.provider_unconfigured": "Идентификациони провајдер није конфигурисан."
+}

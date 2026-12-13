@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">דער שמו של מפקד אינפֿאָרמאַציע אין פוגע.</text>
+  <text key="ender.identity.provider_unknown">אין דעריבער, אין דעריבער, אין דעריבער, אין דעריבער.</text>
+  <text key="ender.identity.provider_unconfigured">אין די אינטראקציה צו אינטראקציה.</text>
+</translations>

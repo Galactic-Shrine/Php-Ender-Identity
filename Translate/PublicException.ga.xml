@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Tá ainm an tsoláthraí aitheantóir neamhbhailí.</text>
+  <text key="ender.identity.provider_unknown">Níl an soláthraí aitheantóir iarrtha anaithnid.</text>
+  <text key="ender.identity.provider_unconfigured">Níl an soláthraí aitheantóir cumraithe.</text>
+</translations>

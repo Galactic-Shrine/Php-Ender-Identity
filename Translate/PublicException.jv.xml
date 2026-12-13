@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Nama penyedia identitas iku tidak sah.</text>
+  <text key="ender.identity.provider_unknown">Penyedia identifikasi sing dituntut iku tak dikenal.</text>
+  <text key="ender.identity.provider_unconfigured">Penyedia pengidentifikasi tidak dikonfigurasi.</text>
+</translations>

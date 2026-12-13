@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "tanımlayıcı sağlayıcı adı geçersizdir.",
+  "ender.identity.provider_unknown": "Talep edilen tanımlayıcı sağlayıcı bilinmemektedir.",
+  "ender.identity.provider_unconfigured": "tanımlayıcı sağlayıcı yapılandırılmıyor."
+}

@@ -1,0 +1,3 @@
+ender.identity.provider_name_invalid: "标识符提供者名称无效。"
+ender.identity.provider_unknown: "请求的标识器提供者未知。"
+ender.identity.provider_unconfigured: "未配置标识符提供者。"

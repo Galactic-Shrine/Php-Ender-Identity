@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">ລະຫັດການບໍລິການການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການ</text>
+  <text key="ender.identity.provider_unknown">ຜູ້ສະຫນອງການຢັ້ງຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນຢືນ.</text>
+  <text key="ender.identity.provider_unconfigured">ຜູ້ສະຫນອງການ identifier ແມ່ນບໍ່ຖືກສ້າງຕັ້ງຂຶ້ນ.</text>
+</translations>

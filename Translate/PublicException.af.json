@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Die naam van die aanbieder is vals.",
+  "ender.identity.provider_unknown": "Die verzoekde identifierende provider is onbekend.",
+  "ender.identity.provider_unconfigured": "Die identifikasie-aanbieder is nie geconfigureer nie."
+}

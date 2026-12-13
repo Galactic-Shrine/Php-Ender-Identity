@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Identifikatora nodrošinātāja nosaukums nav derīgs.</text>
+  <text key="ender.identity.provider_unknown">Pieprasītā identifikatora nodrošinātājs nav zināms.</text>
+  <text key="ender.identity.provider_unconfigured">Identifikatoru sniedzējs nav konfigurēts.</text>
+</translations>

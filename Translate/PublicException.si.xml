@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන් අමුත්තන්</text>
+  <text key="ender.identity.provider_unknown">ඉල්ලූ පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික පෞද්ගලික</text>
+  <text key="ender.identity.provider_unconfigured">හඳුනාගැනීම් සැපයුම්කරුවා හඳුනාගත නොහැකිය.</text>
+</translations>

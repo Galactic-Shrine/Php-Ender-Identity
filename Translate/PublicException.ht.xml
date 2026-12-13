@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.identity.provider_name_invalid">Nòm nan founisè a se invalid.</text>
+  <text key="ender.identity.provider_unknown">Pwodwi identifye yo te mande yo pa konnen.</text>
+  <text key="ender.identity.provider_unconfigured">Pwodwi ID se pa konfigir.</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Nama penyedia identifier tidak valid.",
+  "ender.identity.provider_unknown": "Penyedia identifier yang diminta tidak diketahui.",
+  "ender.identity.provider_unconfigured": "Penyedia identifier tidak dikonfigurasi."
+}

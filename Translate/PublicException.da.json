@@ -1,0 +1,5 @@
+{
+  "ender.identity.provider_name_invalid": "Identifikatorens navn er ugyldigt.",
+  "ender.identity.provider_unknown": "Den anmodede id-udbyder er ukendt.",
+  "ender.identity.provider_unconfigured": "Identifikationsudbyderen er ikke konfigureret."
+}
